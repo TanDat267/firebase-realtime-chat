@@ -1,0 +1,13 @@
+body{margin:0;font-family:system-ui,sans-serif;background:#eef2f6;color:#181d27}
+.app{max-width:720px;margin:24px auto;background:#fff;border:1px solid #d5dbe6;min-height:80vh;display:flex;flex-direction:column}
+header{padding:14px 16px;border-bottom:1px solid #d5dbe6}
+header h1{margin:0 0 4px;font-size:20px}
+header p{margin:0;color:#667084;font-size:13px}
+.messages{flex:1;overflow:auto;padding:12px 16px;display:grid;gap:8px}
+.msg{padding:8px 10px;background:#f7f9fc;border:1px solid #e3e8ef}
+.msg b{display:block;font-size:12px;color:#1f4f7a}
+.msg span{font-size:14px}
+form{display:grid;grid-template-columns:140px 1fr auto;gap:8px;padding:12px;border-top:1px solid #d5dbe6}
+input,button{padding:10px;border:1px solid #c5ceda;font:inherit}
+button{background:#1f4f7a;color:#fff;border:0;font-weight:600;cursor:pointer}
+@media (max-width:640px){form{grid-template-columns:1fr}}
